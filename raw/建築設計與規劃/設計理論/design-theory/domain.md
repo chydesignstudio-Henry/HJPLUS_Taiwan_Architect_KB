@@ -1,3 +1,8 @@
+---
+type: Knowledge Entry
+title: "設計理論"
+---
+
 # 設計理論
 
 ## 為什麼重要？
@@ -37,4 +42,4 @@
 
 ## 延伸閱讀
 
-- [原始技能文檔](Skills-Architects/skills/design-theory/)
+- 原始技能文檔：Skills-Architects 國際技能模組（原始資料夾已自本庫移除，僅留出處註記）

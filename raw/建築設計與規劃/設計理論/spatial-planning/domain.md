@@ -1,3 +1,8 @@
+---
+type: Knowledge Entry
+title: "空間規劃"
+---
+
 # 空間規劃
 
 ## 為什麼重要？
@@ -48,4 +53,4 @@
 
 ## 延伸閱讀
 
-- [原始技能文檔](Skills-Architects/skills/spatial-planning/)
+- 原始技能文檔：Skills-Architects 國際技能模組（原始資料夾已自本庫移除，僅留出處註記）

@@ -1,3 +1,8 @@
+---
+type: Knowledge Entry
+title: "概念設計"
+---
+
 # 概念設計
 
 ## 為什麼重要？
@@ -38,4 +43,4 @@
 
 ## 延伸閱讀
 
-- [原始技能文檔](Skills-Architects/skills/concept-design/)
+- 原始技能文檔：Skills-Architects 國際技能模組（原始資料夾已自本庫移除，僅留出處註記）

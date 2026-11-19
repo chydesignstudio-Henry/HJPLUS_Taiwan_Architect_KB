@@ -1,4 +1,9 @@
-# Acoustic Design Domain Knowledge
+---
+type: Knowledge Entry
+title: "建築聲學設計"
+---
+
+# 建築聲學設計
 
 ## 定義
 建築聲學設計是通過空間形狀、材料選擇與構造設計，創造舒適聲環境並控制噪音干擾。
